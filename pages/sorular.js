@@ -2,6 +2,8 @@ import { useState, useMemo } from 'react'
 import useLang from '../components/useLang'
 import Nav from '../components/Nav'
 import Footer from '../components/Footer'
+import KonuListesi from '../components/KonuListesi'
+import KONULAR from '../components/konular'
 import sorularData from '../data/sorular.json'
 
 export default function Sorular() {
@@ -10,31 +12,10 @@ export default function Sorular() {
   const [acikBolum, setAcikBolum] = useState(null)
   const [acikSoru, setAcikSoru] = useState(null)
 
-  const katEN = {
-    'KİTAP VE KAYNAK': 'BOOK AND SOURCE',
-    'MADDE': 'MATTER',
-    'DÜALİTE VE HAREKET': 'DUALITY AND MOTION',
-    'KÂİNATLAR': 'UNIVERSES',
-    'RUH': 'SPIRIT',
-    'ASLİ PRENSİP': 'PRIMORDIAL PRINCIPLE',
-    'VARLIK': 'BEING',
-    'ÜNİTE VE TESİRLER': 'UNIT AND INFLUENCES',
-    'TEKÂMÜL': 'EVOLUTION',
-    'İNSAN': 'THE HUMAN',
-    'BEYİN VE ŞUUR': 'BRAIN AND CONSCIOUSNESS',
-    'VİCDAN': 'CONSCIENCE',
-    'SPATYOM': 'SPATYOM',
-    'YARI SÜPTİL ÂLEM': 'SEMI-SUBTLE REALM',
-    'VAZİFE PLÂNI': 'PLANE OF DUTY',
-    'KADER MEKANİZMASI': 'FATE MECHANISM',
-    'REENKARNASYON': 'REINCARNATION',
-    'DİNLER': 'RELIGIONS',
-    'ZAMAN': 'TIME',
-    'RÜYA VE MEDYUMLUK': 'DREAMS AND MEDIUMSHIP',
-    'DÜNYANIN GELECEĞİ': 'FUTURE OF THE WORLD',
-    'FELSEFİ SORULAR': 'PHILOSOPHICAL QUESTIONS'
+  const getKat = (k) => {
+    const konu = KONULAR.find(x => x.kat === k)
+    return lang === 'en' && konu ? konu.en.toUpperCase() : k
   }
-  const getKat = (k) => (lang === 'en' && katEN[k]) ? katEN[k] : k
 
   const getSoru = (s) => (lang === 'en' && s.soru_en) ? s.soru_en : s.soru
   const getCevap = (s) => (lang === 'en' && s.cevap_en) ? s.cevap_en : s.cevap
@@ -95,6 +76,13 @@ export default function Sorular() {
                 </div>
               </div>
             ))}
+          </div>
+        )}
+
+        {!filtreliSorular && (
+          <div style={{marginBottom:28}}>
+            <h2 className="konu-altbaslik">{lang === 'tr' ? 'Konulara göre okuyun' : 'Read by topic'}</h2>
+            <KonuListesi lang={lang} />
           </div>
         )}
 

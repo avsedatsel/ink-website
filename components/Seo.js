@@ -43,12 +43,12 @@ const SAYFALAR = {
   },
 }
 
-export default function Seo({ lang }) {
+export default function Seo({ lang, seo }) {
   const { pathname } = useRouter()
-  const sayfa = SAYFALAR[pathname]
+  const sayfa = seo || SAYFALAR[pathname]
   if (!sayfa) return null
   const [baslik, aciklama] = sayfa[lang] || sayfa.tr
-  const adres = SITE + pathname
+  const adres = SITE + (seo ? seo.yol : pathname)
 
   return (
     <Head>

@@ -1,0 +1,26 @@
+// 1000 sorunun 22 konusu. "kat" değeri data/sorular.json içindeki kat ile birebir aynı olmalı.
+const KONULAR = [
+  { slug: 'kitap-ve-kaynak', kat: 'KİTAP VE KAYNAK', tr: 'Kitap ve Kaynak', en: 'Book and Source' },
+  { slug: 'madde', kat: 'MADDE', tr: 'Madde', en: 'Matter' },
+  { slug: 'dualite-ve-hareket', kat: 'DÜALİTE VE HAREKET', tr: 'Düalite ve Hareket', en: 'Duality and Motion' },
+  { slug: 'kainatlar', kat: 'KÂİNATLAR', tr: 'Kâinatlar', en: 'Universes' },
+  { slug: 'ruh', kat: 'RUH', tr: 'Ruh', en: 'Spirit' },
+  { slug: 'asli-prensip', kat: 'ASLİ PRENSİP', tr: 'Asli Prensip', en: 'Primordial Principle' },
+  { slug: 'varlik', kat: 'VARLIK', tr: 'Varlık', en: 'Being' },
+  { slug: 'unite-ve-tesirler', kat: 'ÜNİTE VE TESİRLER', tr: 'Ünite ve Tesirler', en: 'Unit and Influences' },
+  { slug: 'tekamul', kat: 'TEKÂMÜL', tr: 'Tekâmül', en: 'Evolution' },
+  { slug: 'insan', kat: 'İNSAN', tr: 'İnsan', en: 'The Human' },
+  { slug: 'beyin-ve-suur', kat: 'BEYİN VE ŞUUR', tr: 'Beyin ve Şuur', en: 'Brain and Consciousness' },
+  { slug: 'vicdan', kat: 'VİCDAN', tr: 'Vicdan', en: 'Conscience' },
+  { slug: 'spatyom', kat: 'SPATYOM', tr: 'Spatyom', en: 'Spatyom' },
+  { slug: 'yari-suptil-alem', kat: 'YARI SÜPTİL ÂLEM', tr: 'Yarı Süptil Âlem', en: 'Semi-Subtle Realm' },
+  { slug: 'vazife-plani', kat: 'VAZİFE PLÂNI', tr: 'Vazife Plânı', en: 'Plane of Duty' },
+  { slug: 'kader-mekanizmasi', kat: 'KADER MEKANİZMASI', tr: 'Kader Mekanizması', en: 'Fate Mechanism' },
+  { slug: 'reenkarnasyon', kat: 'REENKARNASYON', tr: 'Reenkarnasyon', en: 'Reincarnation' },
+  { slug: 'dinler', kat: 'DİNLER', tr: 'Dinler', en: 'Religions' },
+  { slug: 'zaman', kat: 'ZAMAN', tr: 'Zaman', en: 'Time' },
+  { slug: 'ruya-ve-medyumluk', kat: 'RÜYA VE MEDYUMLUK', tr: 'Rüya ve Medyumluk', en: 'Dreams and Mediumship' },
+  { slug: 'dunyanin-gelecegi', kat: 'DÜNYANIN GELECEĞİ', tr: 'Dünyanın Geleceği', en: 'Future of the World' },
+  { slug: 'felsefi-sorular', kat: 'FELSEFİ SORULAR', tr: 'Felsefi Sorular', en: 'Philosophical Questions' },
+]
+export default KONULAR

@@ -5,7 +5,7 @@ export default function App({ Component, pageProps }) {
   const [lang] = useLang()
   return (
     <>
-      <Seo lang={lang} />
+      <Seo lang={lang} seo={pageProps.seo} />
       <Component {...pageProps} />
     </>
   )
