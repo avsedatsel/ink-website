@@ -18,7 +18,7 @@ export default function Sozluk() {
       <Nav lang={lang} setLang={setLang} />
       <div className="page-wrap">
         <h1 className="page-title">
-          {lang === 'tr' ? 'Kavramlar Sozlugu' : 'Glossary of Terms'}
+          {lang === 'tr' ? 'Kavramlar Sözlüğü' : 'Glossary of Terms'}
         </h1>
         {harfler.map(h => {
           const kavramlar = sozlukData.filter(k => getTerim(k)[0].toUpperCase() === h)

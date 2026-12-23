@@ -20,7 +20,7 @@ export default function Pratik() {
         <h1 className="page-title">
           {lang==='tr' ? 'Pratik Uygulama' : 'Practical Guide'}
           <span style={{fontSize:14,color:'var(--text3)',fontWeight:400,marginLeft:12,fontFamily:'system-ui'}}>
-            {lang==='tr' ? '— Hayatin Zor Anlarinda INK' : "— INK for Life's Hardest Moments"}
+            {lang==='tr' ? '— Hayatın Zor Anlarında INK' : "— INK for Life's Hardest Moments"}
           </span>
         </h1>
 

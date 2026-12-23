@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 export default function Nav({ lang, setLang }) {
   const router = useRouter()
   const t = {
-    tr: { s: '1000 Soru', k: 'Kitap', g: 'Sozluk', p: 'Pratik', a: 'Hakkinda' },
+    tr: { s: '1000 Soru', k: 'Kitap', g: 'Sözlük', p: 'Pratik', a: 'Hakkında' },
     en: { s: '1000 Questions', k: 'Book', g: 'Glossary', p: 'Practical', a: 'About' }
   }[lang]
 
